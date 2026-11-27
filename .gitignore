@@ -1,0 +1,13 @@
+.env
+.venv/
+venv/
+__pycache__/
+.pytest_cache/
+*.pyc
+node_modules/
+dist/
+*.db
+*.sqlite
+*.sqlite3
+*.log
+runtime-validation-report.md
